@@ -7,4 +7,4 @@ name = st.text_input("your name here")
 if name:
     st.success(f"hello, {name}!")
 
-st.metric("builds","1")
+st.metric("builds","2") # Changed from 1 to 2
